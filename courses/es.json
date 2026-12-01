@@ -6,6 +6,9 @@
   "order": 3,
   "color": "#9C3D3D",
   "blurb": "Everyday Spanish with tú. Words lean toward Spain: billete, zumo, colegio. Pronunciation is a bundled Spain Spanish voice.",
+  "dir": "ltr",
+  "script": "Latn",
+  "roman": "",
   "units": [
     {
       "id": "es-u1",

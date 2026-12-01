@@ -6,6 +6,9 @@
   "order": 1,
   "color": "#1F5C57",
   "blurb": "Practical Bahasa Indonesia with saya and kamu. Verbs do not change for person. Pronunciation uses this phone's Indonesian voice when one is installed.",
+  "dir": "ltr",
+  "script": "Latn",
+  "roman": "",
   "units": [
     {
       "id": "id-u1",
@@ -27757,13 +27760,13 @@
               "prompt": "Go straight and then turn left",
               "answer": "Jalan lurus lalu belok kiri",
               "choices": [
-                "Seberang jalan",
+                "Menyeberang jalan",
                 "Kita hampir sampai",
                 "Jalan lurus lalu belok kiri",
                 "Ambil jalan kedua di kanan"
               ],
               "glosses": {
-                "Seberang jalan": "Cross the street",
+                "Menyeberang jalan": "Cross the street",
                 "Kita hampir sampai": "We are almost there",
                 "Jalan lurus lalu belok kiri": "Go straight and then turn left",
                 "Ambil jalan kedua di kanan": "Take the second street on the right"
@@ -27783,7 +27786,7 @@
               ],
               "glosses": {
                 "We are almost there": "Kita hampir sampai",
-                "Cross the street": "Seberang jalan",
+                "Cross the street": "Menyeberang jalan",
                 "Follow this street": "Ikuti jalan ini",
                 "The station is past the bridge": "Stasiunnya sesudah jembatan"
               },
@@ -27830,7 +27833,7 @@
                 },
                 {
                   "en": "Cross the street",
-                  "target": "Seberang jalan"
+                  "target": "Menyeberang jalan"
                 },
                 {
                   "en": "Take the second street on the right",
@@ -27842,16 +27845,16 @@
                 "Stasiunnya sesudah jembatan": "The station is past the bridge",
                 "It is next to the bank": "Itu di sebelah bank",
                 "Itu di sebelah bank": "It is next to the bank",
-                "Cross the street": "Seberang jalan",
-                "Seberang jalan": "Cross the street",
+                "Cross the street": "Menyeberang jalan",
+                "Menyeberang jalan": "Cross the street",
                 "Take the second street on the right": "Ambil jalan kedua di kanan",
                 "Ambil jalan kedua di kanan": "Take the second street on the right"
               },
               "vocabIds": [
-                "id-seberang",
+                "id-menyeberang",
                 "id-kedua"
               ],
-              "vocabId": "id-seberang"
+              "vocabId": "id-menyeberang"
             },
             {
               "id": "id-u30-l3-e5",
@@ -28002,7 +28005,7 @@
                 "bank": [
                   "hampir",
                   "sesudah",
-                  "Seberang",
+                  "Menyeberang",
                   "ini",
                   "jembatan",
                   "Stasiunnya"
@@ -35724,8 +35727,8 @@
       "lessonId": "id-u30-l2"
     },
     {
-      "id": "id-seberang",
-      "target": "Seberang",
+      "id": "id-menyeberang",
+      "target": "Menyeberang",
       "en": "Cross the street",
       "lessonId": "id-u30-l3"
     },

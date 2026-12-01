@@ -6,6 +6,9 @@
   "order": 4,
   "color": "#2C3D7A",
   "blurb": "Practical Polish in whole phrases, so the case endings are already in place. Pronunciation is bundled and works offline.",
+  "dir": "ltr",
+  "script": "Latn",
+  "roman": "",
   "units": [
     {
       "id": "pl-u1",

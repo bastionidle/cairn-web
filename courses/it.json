@@ -6,6 +6,9 @@
   "order": 2,
   "color": "#C4622D",
   "blurb": "Everyday Italian with tu, from the first ciao to the station. Pronunciation is bundled and works offline.",
+  "dir": "ltr",
+  "script": "Latn",
+  "roman": "",
   "units": [
     {
       "id": "it-u1",
